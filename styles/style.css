@@ -6,6 +6,7 @@
 }
 body{
     font-family:"Montserrat", sans-serif;
+    color:#FFF;
 }
 header{
     background-color:#303030;
@@ -19,4 +20,43 @@ header{
 }
 .logo{
     height: 70px;
+}
+/*==========================================*/
+.hero{
+    background-image: url(../assets/images/pic02.png);
+    background-size: cover;
+    background-position: center;
+    height: 730px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.hero-content{
+    max-width: 850px;
+    padding:65px;
+    font-size:30px;
+    letter-spacing:1px;
+    margin-bottom:6px;
+}
+.tlt{
+    font-size: 120px;
+    font-weight: 500;
+    letter-spacing:-4px;
+    margin:0;
+    padding:0;
+}
+.boton{
+    background-color:#ff6309;
+    font-family:"Oswald", sans-serif;
+    text-decoration: none;
+    display: inline-block;
+    width:340px;
+    height: 70px;
+    margin-top:40px;
+    color:#FFF;
+    text-align: center;
+    padding:10px;
+    border-radius: 4px;
 }
