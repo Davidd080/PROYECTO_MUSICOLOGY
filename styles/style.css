@@ -119,3 +119,57 @@ header{
 /*==========================================
         PRICING
 ============================================*/
+.pricing{
+    background-color: #303030;
+    height: 370px;
+    padding:20px;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.cards-pricing{
+    background-color: #303030;
+    padding-top:20px;
+    font-size:22.5px;
+    height: 650px;
+
+    display: flex;
+    justify-content: center;
+}
+.pricing-card{
+    background-color: #ff6309;
+    width:390px;
+    height: 525px;
+    margin:0 30px;
+    padding-top: 70px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    gap:20px;
+}
+.hPC{
+    font-family:"Oswald", sans-serif;
+    font-size:40px;
+    font-weight:500;
+    margin-top: 34px;
+    margin-bottom:5px;
+}
+.btnPC{
+    background-color: #303030;
+    font-family:"Oswald", sans-serif;
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    line-height: 50px;
+    color: #FFF;
+    width:90%;
+    height: 70px;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
