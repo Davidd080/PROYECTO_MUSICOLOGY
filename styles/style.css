@@ -21,11 +21,13 @@ header{
 .logo{
     height: 70px;
 }
-/*==========================================*/
+/*==========================================
+        MUSICOLOGY
+============================================*/
 .hero{
-    background-image: url(../assets/images/pic02.png);
+    background-image: url(../assets/images/background.png);
     background-size: cover;
-    background-position: center;
+    background-position:0 -100px;
     height: 730px;
     padding: 20px;
 
@@ -60,3 +62,60 @@ header{
     padding:10px;
     border-radius: 4px;
 }
+/*==========================================
+        DANCE TOUR
+============================================*/
+.dance-tour{
+    background-color:#ff6309;
+    padding:58px 20px 82px 20px;
+}
+.tltDT{
+    font-family:"Oswald", sans-serif;
+    font-size: 80.5px;;
+    text-align: center;
+    margin-top:24px;
+}
+.pDT{
+    font-size:30px;
+    max-width:920px;
+    margin:0 auto;
+    margin-top:32.5px;
+    
+    text-align: center;
+    letter-spacing:1px;
+}
+.card-info{
+    background-color:#303030;
+    padding:20px;
+}
+.cards-container{
+    background-color:#ff6309;
+    font-size:22.5px;
+    text-align: center;
+    height: 620px;
+
+    display:flex;
+    justify-content: center;
+    gap:30px;
+}
+.tour-card{
+    width:390px;
+    margin:0 18px;
+}
+.imgcard{
+    width:100%;
+    display: block;
+}
+.pC{
+    margin-bottom:12px;
+    letter-spacing:1px;
+}
+.hC{
+    font-family:"Oswald", sans-serif;
+    font-size:40px;
+    font-weight:normal;
+    margin-bottom:5px;
+}
+/*==========================================
+        PRICING
+============================================*/
